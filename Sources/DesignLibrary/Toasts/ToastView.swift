@@ -14,6 +14,15 @@ public struct ToastView: View {
         self.model = model
     }
     
+    /// The window background on each platform; the fallback when glass is unavailable.
+    private static var systemBackground: Color {
+        #if canImport(UIKit)
+        Color(uiColor: .systemBackground)
+        #else
+        Color(nsColor: .windowBackgroundColor)
+        #endif
+    }
+
     public var body: some View {
         VStack(alignment: .leading) {
             HStack(alignment: .center) {
@@ -48,7 +57,7 @@ public struct ToastView: View {
                     }
                 }
                 .padding()
-                .conditionalGlass(legacyColor: .init(uiColor: .systemBackground))
+                .conditionalGlass(legacyColor: Self.systemBackground)
                 .frame(maxWidth: .infinity)
                 .clipShape(RoundedRectangle(cornerRadius: .greatestFiniteMagnitude))
                 .background(
@@ -72,7 +81,7 @@ public struct ToastView: View {
         
     }
     .sheet(isPresented: .constant(true)) {
-        if #available(iOS 16.4, *) {
+        if #available(iOS 16.4, macOS 13.3, *) {
             VStack {
                 ToastView(model: .init(style: .success(title: "title", message: "message"), shouldDismiss: { }))
                 

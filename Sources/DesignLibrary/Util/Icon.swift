@@ -20,7 +20,9 @@ public struct Icon: View {
     public init(
         iconName: IconNames,
         size: IconSize = .standard,
-        color: Color =  UITraitCollection.current.userInterfaceStyle == .light ? .black : .white) {
+        // `.primary` is black in light and white in dark on every platform, which is what the
+        // trait-collection check was reproducing by hand — and UIKit does not exist on macOS.
+        color: Color = .primary) {
             self.iconName = iconName
             self.size = size
             self.color = color

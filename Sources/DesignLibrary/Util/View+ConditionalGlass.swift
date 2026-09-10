@@ -9,7 +9,7 @@ import SwiftUI
 extension View {
     @ViewBuilder
     func conditionalGlass(tint: Color? = nil, legacyColor: Color? = nil) -> some View {
-        if #available(iOS 26.0, *) {
+        if #available(iOS 26.0, macOS 26.0, *) {
             if let tint {
                 self
                     .glassEffect(.regular.tint(tint))

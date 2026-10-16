@@ -1,0 +1,492 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		32A8728F5C83A9F6E9129357 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 39AB116E6027EC975F109DC6 /* Foundation.framework */; };
+		7231DCC492BBEBB1F2252D21 /* SnapshotHostApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04253D2549250E9F3538D62C /* SnapshotHostApp.swift */; };
+		7DCEDF42439C425CC8B61CDA /* SnapshotTesting in Frameworks */ = {isa = PBXBuildFile; productRef = 3A2E19CE2A1200CF06632CB2 /* SnapshotTesting */; };
+		896150567958AA6715416E7B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 39AB116E6027EC975F109DC6 /* Foundation.framework */; };
+		B19DDB5FFAE8790EBAF395CF /* ToastSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0884F6AB03A98FB0E7CE968C /* ToastSnapshotTests.swift */; };
+		B387AB164E41887CB2556AED /* DesignLibrary in Frameworks */ = {isa = PBXBuildFile; productRef = 16E679801B201F8D5AC81C29 /* DesignLibrary */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		392F1EA9B54FDFE1CEB52962 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 40FF6EBE62FB3AB52411D184 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 984B5EB333125092E96F8112;
+			remoteInfo = SnapshotHost;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		04253D2549250E9F3538D62C /* SnapshotHostApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SnapshotHostApp.swift; sourceTree = "<group>"; };
+		0884F6AB03A98FB0E7CE968C /* ToastSnapshotTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ToastSnapshotTests.swift; sourceTree = "<group>"; };
+		18C6DA386EC713F12031AC8D /* SnapshotTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SnapshotTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		39AB116E6027EC975F109DC6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		4B57D37237D3778B9F1B283D /* SnapshotHost.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SnapshotHost.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		411F893048C44836FC0161F8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				896150567958AA6715416E7B /* Foundation.framework in Frameworks */,
+				B387AB164E41887CB2556AED /* DesignLibrary in Frameworks */,
+				7DCEDF42439C425CC8B61CDA /* SnapshotTesting in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A1D7C6C6D59BD8F289DA99A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				32A8728F5C83A9F6E9129357 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		549B5A0D051363AE76EDD084 /* SnapshotTests */ = {
+			isa = PBXGroup;
+			children = (
+				0884F6AB03A98FB0E7CE968C /* ToastSnapshotTests.swift */,
+			);
+			name = SnapshotTests;
+			path = SnapshotTests;
+			sourceTree = "<group>";
+		};
+		9C9671B8AB6C25B1A3F5A9EE /* SnapshotHostApp */ = {
+			isa = PBXGroup;
+			children = (
+				04253D2549250E9F3538D62C /* SnapshotHostApp.swift */,
+			);
+			name = SnapshotHostApp;
+			path = SnapshotHostApp;
+			sourceTree = "<group>";
+		};
+		BB7DAE7C6B8C1B63EC29CB15 = {
+			isa = PBXGroup;
+			children = (
+				D6E38BDB6762E3EF3AA9D765 /* Products */,
+				D4EF18FF2210F8F7E85FBE5B /* Frameworks */,
+				9C9671B8AB6C25B1A3F5A9EE /* SnapshotHostApp */,
+				549B5A0D051363AE76EDD084 /* SnapshotTests */,
+			);
+			sourceTree = "<group>";
+		};
+		C10D28DD493CFE01E14D2BA1 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				39AB116E6027EC975F109DC6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		D4EF18FF2210F8F7E85FBE5B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C10D28DD493CFE01E14D2BA1 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D6E38BDB6762E3EF3AA9D765 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4B57D37237D3778B9F1B283D /* SnapshotHost.app */,
+				18C6DA386EC713F12031AC8D /* SnapshotTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		244ECD312DC992483320A2B0 /* SnapshotTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D5326E9313DF689928C54AF3 /* Build configuration list for PBXNativeTarget "SnapshotTests" */;
+			buildPhases = (
+				31D1312651F274494265FE88 /* Sources */,
+				411F893048C44836FC0161F8 /* Frameworks */,
+				633FFC6A7F93CEC65A463CEE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A92557E7A23FDA03A74EC60D /* PBXTargetDependency */,
+			);
+			name = SnapshotTests;
+			packageProductDependencies = (
+				16E679801B201F8D5AC81C29 /* DesignLibrary */,
+				3A2E19CE2A1200CF06632CB2 /* SnapshotTesting */,
+			);
+			productName = SnapshotTests;
+			productReference = 18C6DA386EC713F12031AC8D /* SnapshotTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		984B5EB333125092E96F8112 /* SnapshotHost */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6EA61713388B0C175B750268 /* Build configuration list for PBXNativeTarget "SnapshotHost" */;
+			buildPhases = (
+				EEAD8DD73349F6927B52EDCE /* Sources */,
+				5A1D7C6C6D59BD8F289DA99A /* Frameworks */,
+				E931A91BDA6E581B49816A72 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SnapshotHost;
+			productName = SnapshotHost;
+			productReference = 4B57D37237D3778B9F1B283D /* SnapshotHost.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		40FF6EBE62FB3AB52411D184 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = DBC89204041A3E1337795A0A /* Build configuration list for PBXProject "SnapshotHost" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BB7DAE7C6B8C1B63EC29CB15;
+			minimizedProjectReferenceProxies = 0;
+			packageReferences = (
+				B80E894C0B19A120C13CCDEB /* XCLocalSwiftPackageReference ".." */,
+				09ADC356CC7CA1522460CE00 /* XCRemoteSwiftPackageReference "swift-snapshot-testing" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D6E38BDB6762E3EF3AA9D765 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				984B5EB333125092E96F8112 /* SnapshotHost */,
+				244ECD312DC992483320A2B0 /* SnapshotTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		633FFC6A7F93CEC65A463CEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E931A91BDA6E581B49816A72 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		31D1312651F274494265FE88 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B19DDB5FFAE8790EBAF395CF /* ToastSnapshotTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EEAD8DD73349F6927B52EDCE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7231DCC492BBEBB1F2252D21 /* SnapshotHostApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A92557E7A23FDA03A74EC60D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SnapshotHost;
+			target = 984B5EB333125092E96F8112 /* SnapshotHost */;
+			targetProxy = 392F1EA9B54FDFE1CEB52962 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		10FAD0D42692C2ECF5C2DE95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.DesignLibrarySnapshotTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SnapshotHost.app/SnapshotHost";
+			};
+			name = Debug;
+		};
+		1AB146FFD04B9D40809CAE74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.DesignLibrarySnapshotTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SnapshotHost.app/SnapshotHost";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3745233A2AAAF2F966C76F1D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.DesignLibrarySnapshotHost;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5B7634F3E383F7CAD46D4D6E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.DesignLibrarySnapshotHost;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		681267125E7654C6D4ACE957 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E049702BD9040F182ECC3FC3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6EA61713388B0C175B750268 /* Build configuration list for PBXNativeTarget "SnapshotHost" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B7634F3E383F7CAD46D4D6E /* Release */,
+				3745233A2AAAF2F966C76F1D /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D5326E9313DF689928C54AF3 /* Build configuration list for PBXNativeTarget "SnapshotTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1AB146FFD04B9D40809CAE74 /* Release */,
+				10FAD0D42692C2ECF5C2DE95 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DBC89204041A3E1337795A0A /* Build configuration list for PBXProject "SnapshotHost" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				681267125E7654C6D4ACE957 /* Debug */,
+				E049702BD9040F182ECC3FC3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B80E894C0B19A120C13CCDEB /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		09ADC356CC7CA1522460CE00 /* XCRemoteSwiftPackageReference "swift-snapshot-testing" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-snapshot-testing";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.19.6;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		16E679801B201F8D5AC81C29 /* DesignLibrary */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B80E894C0B19A120C13CCDEB /* XCLocalSwiftPackageReference ".." */;
+			productName = DesignLibrary;
+		};
+		3A2E19CE2A1200CF06632CB2 /* SnapshotTesting */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 09ADC356CC7CA1522460CE00 /* XCRemoteSwiftPackageReference "swift-snapshot-testing" */;
+			productName = SnapshotTesting;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 40FF6EBE62FB3AB52411D184 /* Project object */;
+}

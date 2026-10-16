@@ -25,9 +25,6 @@ let package = Package(
             ],
             resources: [
                 .process("Assets")
-            ]),
-        .testTarget(
-            name: "DesignLibraryTests",
-            dependencies: ["DesignLibrary"]),
+            ])
     ]
 )

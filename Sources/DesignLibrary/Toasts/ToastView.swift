@@ -14,6 +14,11 @@ public struct ToastView: View {
         self.model = model
     }
     
+    private static let cornerRadius: CGFloat = 32
+    private static let borderWidth: CGFloat = 2
+    private static let glassTintOpacity: CGFloat = 0.2
+    private static let shape = RoundedRectangle(cornerRadius: cornerRadius, style: .circular)
+
     /// The window background on each platform; the fallback when glass is unavailable.
     private static var systemBackground: Color {
         #if canImport(UIKit)
@@ -57,21 +62,20 @@ public struct ToastView: View {
                     }
                 }
                 .padding()
-                .conditionalGlass(legacyColor: Self.systemBackground)
-                .frame(maxWidth: .infinity)
-                .clipShape(RoundedRectangle(cornerRadius: .greatestFiniteMagnitude))
-                .background(
-                    RoundedRectangle(cornerRadius: .greatestFiniteMagnitude)
-                        .stroke(lineWidth: 2)
-                        .foregroundStyle(model.style.color)
+                .conditionalGlass(
+                    in: Self.shape,
+                    tint: model.style.color.opacity(Self.glassTintOpacity),
+                    legacyColor: Self.systemBackground)
+                .overlay(
+                    Self.shape
+                        .stroke(model.style.color, lineWidth: Self.borderWidth)
                         .shadow(color: Color(.shadow).opacity(0.25), radius: 2, x: 1, y: 1)
                 )
-                .background(.clear)
                 .padding(.all, .large)
 
         }
         .task {
-            model.setDismissTimer()
+            await model.dismissAfterTimeout()
         }
     }
 }

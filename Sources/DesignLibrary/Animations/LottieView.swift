@@ -8,6 +8,16 @@
 import SwiftUI
 import Lottie
 
+/// Whether the system is currently showing a light appearance, on whichever platform this
+/// is compiled for.
+private var isLightAppearance: Bool {
+    #if canImport(UIKit)
+    return UITraitCollection.current.userInterfaceStyle == .light
+    #else
+    return NSApplication.shared.effectiveAppearance.bestMatch(from: [.aqua, .darkAqua]) != .darkAqua
+    #endif
+}
+
 public enum DesignAnimations {
     //loading
     case jumpLoading
@@ -21,18 +31,19 @@ public enum DesignAnimations {
         case .jumpLoading:
             return "jumpLoading"
         case .skipLoading:
-            return UITraitCollection.current.userInterfaceStyle == .light ? "skippingLoadingLight" : "skippingLoadingDark"
+            return isLightAppearance ? "skippingLoadingLight" : "skippingLoadingDark"
         case .pigeonLoading:
-            return UITraitCollection.current.userInterfaceStyle == .light ? "pigeonLoadingLight" : "pigeonLoadingDark"
+            return isLightAppearance ? "pigeonLoadingLight" : "pigeonLoadingDark"
         case .fountain:
-            return UITraitCollection.current.userInterfaceStyle == .light ? "fountainAnimationLight" : "fountainAnimationDark"
+            return isLightAppearance ? "fountainAnimationLight" : "fountainAnimationDark"
         case .standardLoading:
-            return UITraitCollection.current.userInterfaceStyle == .light ? "standardLoading" : "standardLoadingDark"
+            return isLightAppearance ? "standardLoading" : "standardLoadingDark"
             
         }
     }
 }
- 
+
+#if canImport(UIKit)
 public struct LottieView: UIViewRepresentable {
     let lottieFile: DesignAnimations
     let loopMode: LottieLoopMode
@@ -46,7 +57,40 @@ public struct LottieView: UIViewRepresentable {
     
     public func makeUIView(context: Context) -> some UIView {
         let view = UIView(frame: .zero)
+        attach(to: view)
+        return view
+    }
  
+    public func updateUIView(_ uiView: UIViewType, context: Context) {}
+
+    private func attach(to view: UIView) {
+        animationView.animation = LottieAnimation.named(lottieFile.animationName, bundle: .module)
+        animationView.contentMode = .scaleAspectFit
+        animationView.loopMode = loopMode
+        animationView.play()
+ 
+        view.addSubview(animationView)
+ 
+        animationView.translatesAutoresizingMaskIntoConstraints = false
+        animationView.heightAnchor.constraint(equalTo: view.heightAnchor).isActive = true
+        animationView.widthAnchor.constraint(equalTo: view.widthAnchor).isActive = true
+    }
+}
+#else
+public struct LottieView: NSViewRepresentable {
+    let lottieFile: DesignAnimations
+    let loopMode: LottieLoopMode
+    
+    let animationView = LottieAnimationView()
+    
+    public init(lottieFile: DesignAnimations, loopMode: LottieLoopMode = .loop) {
+        self.lottieFile = lottieFile
+        self.loopMode = loopMode
+    }
+    
+    public func makeNSView(context: Context) -> some NSView {
+        let view = NSView(frame: .zero)
+
         animationView.animation = LottieAnimation.named(lottieFile.animationName, bundle: .module)
         animationView.contentMode = .scaleAspectFit
         animationView.loopMode = loopMode
@@ -61,7 +105,6 @@ public struct LottieView: UIViewRepresentable {
         return view
     }
  
-    public func updateUIView(_ uiView: UIViewType, context: Context) {
- 
-    }
+    public func updateNSView(_ nsView: NSViewType, context: Context) {}
 }
+#endif

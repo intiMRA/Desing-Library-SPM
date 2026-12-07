@@ -78,9 +78,12 @@ public class ToastModel {
         self.shouldDismiss = shouldDismiss
     }
     
-    func setDismissTimer() {
-        DispatchQueue.main.asyncAfter(deadline: .now() + .seconds(timeToDismiss)) { [weak self] in
-            self?.shouldDismiss()
+    func dismissAfterTimeout() async {
+        do {
+            try await Task.sleep(for: .seconds(timeToDismiss))
+        } catch {
+            return
         }
+        shouldDismiss()
     }
 }

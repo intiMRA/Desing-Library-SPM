@@ -8,20 +8,20 @@ import SwiftUI
 
 extension View {
     @ViewBuilder
-    func conditionalGlass(tint: Color? = nil, legacyColor: Color? = nil) -> some View {
-        if #available(iOS 26.0, *) {
+    func conditionalGlass(in shape: some Shape, tint: Color? = nil, legacyColor: Color? = nil) -> some View {
+        if #available(iOS 26.0, macOS 26.0, *) {
             if let tint {
                 self
-                    .glassEffect(.regular.tint(tint))
+                    .glassEffect(.regular.tint(tint), in: shape)
             }
             else {
                 self
-                    .glassEffect()
+                    .glassEffect(.regular, in: shape)
             }
         } else {
             if let legacyColor {
                 self
-                    .background(legacyColor)
+                    .background(legacyColor, in: shape)
             }
             else {
                 self
